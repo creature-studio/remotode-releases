@@ -2,8 +2,8 @@
 
 Binary distribution repository for Remotode Server and Node. The application source and development history are not hosted here.
 
-- [Stable releases](https://github.com/zhangsanfeng1094/remotode-releases/releases/latest)
-- [Nightly builds](https://github.com/zhangsanfeng1094/remotode-releases/releases/tag/nightly)
+- [Stable releases](https://github.com/creature-studio/remotode-releases/releases/latest)
+- [Nightly builds](https://github.com/creature-studio/remotode-releases/releases/tag/nightly)
 
 Assets: Linux AMD64 / ARM64, Server (`remotode`) and Node (`remotode-node`), `release-manifest.json`, `checksums.txt`, and `install.sh`.
 
